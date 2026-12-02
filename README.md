@@ -4,7 +4,7 @@
 Hello, I'm Wilson. 👋
 
 I'm currently studying Software Engineering at the University of Waterloo.
-I like build, travel, lift, and watch basketball.
+I like to build, travel, lift, and watch basketball.
 
 More about me: <a href="https://wilsonchenn.com">wilsonchenn.com</a>
 </pre>
